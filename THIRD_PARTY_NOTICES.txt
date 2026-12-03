@@ -1,0 +1,49 @@
+﻿Application license
+VegWeave is distributed under the MIT License; see LICENSE.
+Copyright (c) 2026 kawaitomo456-rgb
+The third-party components and geographic datasets below retain their own licenses and terms.
+
+Additional transport components (v7.0)
+OSMnx (MIT), GeoPandas (BSD), pandas (BSD), pyproj/PROJ (MIT), pyogrio (MIT),
+Requests (Apache-2.0), urllib3 (MIT), charset-normalizer (MIT), idna (BSD).
+Installed license notices are included in licenses/; versions in runtime_versions.json.
+OSM data: © OpenStreetMap contributors, Open Database License (ODbL).
+https://www.openstreetmap.org/copyright
+GSI Fundamental Geospatial Data: https://service.gsi.go.jp/kiban/
+Dataset attribution is saved with candidate and integrated transport results.
+
+Third-party components
+
+This application uses CPython, NumPy, SciPy, scikit-learn, Rasterio/GDAL/PROJ,
+Fiona, Pillow, certifi, LightGBM, joblib, Matplotlib, and Qt for Python (PySide6,
+Shiboken6, Qt Core/Gui/Widgets/Network). Original license texts provided with
+the installed distributions are preserved under licenses/ and _internal/.
+Exact Python package versions are listed in runtime_versions.json.
+
+Qt / PySide6 / Shiboken6
+Copyright (C) The Qt Company Ltd. and other contributors.
+The dynamically linked Qt for Python libraries are used under the GNU Lesser
+General Public License version 3. Copies of LGPLv3 and GPLv3 are in licenses/.
+The libraries are unmodified. Users may replace these shared libraries with
+compatible modified versions; this application imposes no restriction on
+reverse engineering for debugging modifications to those libraries.
+
+Corresponding upstream source code and build instructions:
+https://download.qt.io/official_releases/qt/6.12/6.12.0/single/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/
+https://code.qt.io/pyside/pyside-setup.git/tag/?h=v6.12.0
+https://doc.qt.io/qtforpython-6/building_from_source/index.html
+https://doc.qt.io/qt-6/windows-building.html
+
+Relinking / replacing Qt libraries:
+Close the application, retain a backup of the distribution folder, and replace
+the applicable .dll/.pyd files under _internal/PySide6 and _internal/shiboken6
+with ABI-compatible builds, including their required plugins. Alternatively,
+use the accompanying full application sources and build_gui.py to rebuild
+against your own matching PySide6/Qt build. Keep Python's architecture and ABI
+compatible. The application is not restricted to signed vendor Qt libraries.
+
+The application's own editable Python sources and PyInstaller build recipe
+are provided separately as VegWeave_source_v7_4.zip.
+
+Parcel analysis also includes Shapely / bundled GEOS, scikit-image, imageio, lazy-loader, networkx and tifffile. Their license texts are included under licenses/.

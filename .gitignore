@@ -1,0 +1,55 @@
+# Python and local development environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+
+# Build products and release downloads are published through GitHub Releases
+/build/
+/dist/
+*.exe
+*.dll
+*.pyd
+*.zip
+
+# Working imagery, GIS data, results, models, logs and local credentials
+/work/
+/input/
+/output/
+/outputs/
+/data/
+/cache/
+/osm_cache/
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.geojson
+*.kml
+*.kmz
+*.osm
+*.pbf
+*.joblib
+*.pkl
+*.log
+settings.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Windows/macOS local metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
